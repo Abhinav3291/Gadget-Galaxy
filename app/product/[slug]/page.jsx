@@ -8,7 +8,7 @@ import { StateContext } from "../../../context/StateContext";
 import { useRouter } from "next/navigation";
 
 export const dynamic="force-dynamic";
-const page = ({ params }) => {
+const Page = ({ params }) => {
   
   const [productData, setProductData] = useState([""]);
   const [firstImage, setFirstImage] = useState(null);
@@ -176,4 +176,4 @@ const page = ({ params }) => {
   );
 };
 
-export default page;
+export default Page;

@@ -4,7 +4,7 @@ import toast from "react-hot-toast";
 import React, { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 
-const page = () => {
+const Page = () => {
   const router=useRouter();
   const [address, setAddress] = useState({
     Name: "",
@@ -131,4 +131,4 @@ const page = () => {
   );
 };
 
-export default page;
+export default Page;

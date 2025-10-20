@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import React, { useEffect, useState } from "react";
 export const dynamic="force-dynamic";
-const page = ({ params }) => {
+const Page = ({ params }) => {
   const router = useRouter();
   const [productData, setProductData] = useState([""]);
   // console.log("category", params.category);
@@ -72,4 +72,4 @@ const page = ({ params }) => {
   );
 };
 
-export default page;
+export default Page;

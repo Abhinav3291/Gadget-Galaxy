@@ -8,7 +8,7 @@ import Link from "next/link";
 
 
 // connect();
-const page = () => {
+const Page = () => {
   const router=useRouter();
   const [user,setUser]=useState({
     email:"",
@@ -85,4 +85,4 @@ const page = () => {
   );
 };
 
-export default page;
+export default Page;

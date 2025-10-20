@@ -3,7 +3,7 @@ import React, { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import axios from "axios";
 
-const page = () => {
+const Page = () => {
   // const cart = JSON.parse(localStorage.getItem("cart")) || [];
   const [cart, setCart] = useState([]);
   const router = useRouter();
@@ -189,4 +189,4 @@ const page = () => {
   );
 };
 
-export default page;
+export default Page;

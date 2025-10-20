@@ -2,7 +2,7 @@
 import { useRouter } from 'next/navigation';
 import React, { useEffect } from 'react'
 
-const page = () => {
+const Page = () => {
   const router=useRouter();
   useEffect(() => {
     // Check if the code is running on the client side
@@ -25,4 +25,4 @@ const page = () => {
   )
 }
 
-export default page
+export default Page

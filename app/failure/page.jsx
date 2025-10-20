@@ -2,7 +2,7 @@
 import { useRouter } from 'next/navigation';
 import React from 'react'
 
-const page = () => {
+const Page = () => {
   const router=useRouter();
   return (
     <div className="flex flex-col gap-[1rem] min-h-[90vh] items-center justify-center ">
@@ -18,4 +18,4 @@ const page = () => {
   )
 }
 
-export default page
+export default Page

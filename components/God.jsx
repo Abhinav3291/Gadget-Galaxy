@@ -66,7 +66,7 @@ const God = () => {
             Experience the future of sound with our cutting-edge earbuds.
             Elevate your audio game to new heights, immersing yourself in
             crystal-clear sound and embracing wireless convenience. Discover the
-            perfect blend of style, performance, and innovation , it's time to
+            perfect blend of style, performance, and innovation , it&apos;s time to
             upgrade your listening experience
           </motion.h2>
         </motion.div>
